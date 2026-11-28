@@ -1,0 +1,20 @@
+{
+  "decks": [
+    {
+      "id": "a2c4714d-3ad1-4c5d-a9f1-61a4f5a86f65",
+      "title": "AZ-900 · Azure Fundamentals",
+      "summary": "Core cloud concepts, Azure services, security, pricing and support.",
+      "url": "https://raw.githubusercontent.com/jayfourkey/mindtoast-decks/refs/heads/main/az900.json",
+      "version": 1,
+      "cardCount": 2
+    },
+    {
+      "id": "d4a2c820-5e41-4b76-a2d4-8b1a263d3c5e",
+      "title": "AZ-104 · Azure Administrator",
+      "summary": "Identities, governance, storage, compute, networking and monitoring.",
+      "url": "https://raw.githubusercontent.com/jayfourkey/mindtoast-decks/refs/heads/main/az104.json",
+      "version": 1,
+      "cardCount": 8
+    }
+  ]
+}
